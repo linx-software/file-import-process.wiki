@@ -16,7 +16,7 @@ Task functions should be idempotent i.e. they should have the same result even i
 
 ## Tests
 
-The Tests folder contains all the test functions. By convention all test function names start with 'Test'. The other functions are all there to assist the test functions.
+The Tests folder contains all the test functions. Names of test functions start with 'Test'. The other functions are all there to assist the test functions.
 
 ## UI
 
@@ -32,4 +32,4 @@ The Workers folder contain two Timer Services that drives the process.
 
 `CheckForWorkTimer` asks the workflow engine for external tasks to execute. For each task the engine returns it calls a function in the Tasks folder and marks the task as complete once done.
 
-Functions 'StartWorkflowForFiles` and `CompleteWorkflowTasks` have been extracted from the Timer events so that they can be tested.
+Functions `StartWorkflowForFiles` and `CompleteWorkflowTasks` have been extracted from `CheckForFilesTimer.TimerEvent` and `CheckForWorkTimer.TimerEvent` so that they can be tested.
